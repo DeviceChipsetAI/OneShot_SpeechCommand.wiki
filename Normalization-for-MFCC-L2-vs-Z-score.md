@@ -2,9 +2,9 @@ The input
     50000 pairs of data, [mfcc1, mfcc2, pairs]. mfcc1 and mfcc2 ware two mfcc data calculated by librosa and then do normalization. Pairs here is 0 for different words, 1 for the same words.     
 
 The network struct
-    normalized mfcc 1 -> GRU -> Dense(1024)->BN/Sigmoid----|
-                                                           |--->ABS Concat->Dense(1024, relu)->Dense(1, sigmoid)
-    normalized mfcc 1 -> GRU -> Dense(1024)->BN/Sigmoid----|  
+*     normalized mfcc 1 -> GRU -> Dense(1024)->BN/Sigmoid----|
+*                                                            |--->ABS Concat->Dense(1024, relu)->Dense(1, sigmoid)
+*     normalized mfcc 2 -> GRU -> Dense(1024)->BN/Sigmoid----|  
 
 The result
     L2 normalize
