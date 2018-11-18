@@ -6,11 +6,11 @@ The network struct
 *     normalized mfcc 2 -> GRU -> Dense(1024)->BN/Sigmoid----|  
 
 we did two tests. 
-1, keep the training data "the same words pair" and "the different words pair" the same size. 
-   in siamese_test_on_group, the sigmoid output is more like bigger than .5. 
+* 1. * 1, keep the training data "the same words pair" and "the different words pair" the same size. 
+* 1. *    in siamese_test_on_group, the sigmoid output is more like bigger than .5. 
 
-2, training data  "the same words pair" size is way smaller than "the different words pair". 
-   in siamese_test_on_group, the sigmoid output is more like closer to 0. 
+* 1. * 2, training data  "the same words pair" size is way smaller than "the different words pair". 
+* 1. *    in siamese_test_on_group, the sigmoid output is more like closer to 0. 
 
 with these two tests, we can say the model cannot really take enough features to differential "the same words
  pair" and "the different words pair". when there is more "same", the sigmoid output is more like bigger than .5. when there is more "different", the sigmoid output is closer to 0. 
@@ -22,7 +22,7 @@ in siamese test, because it is binary classification, the test accuracy for test
 while in the siamese_test_on_group, because we try to find out the exactly word, the accuracy drops dramatically. 
 
 the conclusion
-1, the model fail this task. we will close this model. 
-2, we have to find more expressive model. or if we can build a model which can accept different number of input, we may still try one shot on speech command. 
+* 1, the model fail this task. we will close this model. 
+* 2, we have to find more expressive model. or if we can build a model which can accept different number of input, we may still try one shot on speech command. 
 
 
